@@ -9,7 +9,7 @@ function App() {
   const catalogo = [
            {id:1 , nombre:"Los juegos del hambre", categoria:"Ciencia ficcion", rating: 2, imagen:L},
         {id:2 , nombre:"Harry Potter", categoria:"Fantasía", rating: 5, imagen:H },
-        {id:3 , nombre:"La familia del futuro", categoria:"Animada", rating: 5, imagen:F },
+        
   ];
   const estadoInicial = parseInt(localStorage.getItem("Carrito")) || 0;
   const [rentas, setRentas] = useState(estadoInicial);
@@ -19,7 +19,7 @@ function App() {
  }, [rentas]);
  
   const sumarRenta = (id) => {
-    
+
     setRentas({
       ...rentas,
       [id]: (rentas[id] || 0) + 1,
